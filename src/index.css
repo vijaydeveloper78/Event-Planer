@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mauve-700: #854d55;
+  --color-mauve-600: #9e636b;
+  --color-mauve-500: #b0737b;
+  --color-blush-400: #cfa8a3;
+  --color-blush-300: #dfc0bc;
+  --color-blush-200: #ecd8d5;
+  --color-blush-100: #f5eceb;
+  --color-cream-50: #faf5ed;
+  --color-charcoal-900: #232020;
+  --color-charcoal-800: #2f2a2a;
+  --color-ink-900: #2b2121;
+  --color-ink-700: #4c3d3d;
+  --color-ink-500: #6f5e5e;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1ebe5b;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #ffffff;
+    color: #2b2121;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #ffffff;
+    color: #2b2121;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #9e636b;
+    outline-offset: 2px;
+  }
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+/* Soft floating animation for subtle decorative balloons (compositor-only) */
+@keyframes soft-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+.animate-soft-float {
+  animation: soft-float 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-soft-float {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "P.K Events – Balloon & Light Decoration",
+  "description": "P.K Events in Ratlam: Balloon decoration, light decoration, wedding and event planning. Open 24 hours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
